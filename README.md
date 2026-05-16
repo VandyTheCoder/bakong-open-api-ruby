@@ -3,10 +3,17 @@
 [![Gem Version](https://badge.fury.io/rb/bakong-open-api.svg?icon=si%3Arubygems)](https://rubygems.org/gems/bakong-open-api)
 
 A Ruby client for the **Bakong Open API** — the National Bank of Cambodia's
-official HTTP API for verifying KHQR transactions, checking Bakong account
-existence, generating wallet deep links, and managing access tokens.
+HTTP API for verifying KHQR transactions, checking Bakong account existence,
+generating wallet deep links, and managing access tokens.
 
-Built against the official spec at <https://api-bakong.nbc.gov.kh/document>.
+> ⚠️ **Unofficial client.** This gem is **not** an official SDK from the
+> National Bank of Cambodia or any Bakong-affiliated entity. It is an
+> independent, community-maintained Ruby wrapper implemented against the
+> publicly available API documentation at
+> <https://api-bakong.nbc.gov.kh/document>. The NBC has not reviewed,
+> endorsed, or sponsored this project. Always verify behavior against the
+> upstream documentation before relying on it in production.
+
 Zero runtime gem dependencies — uses only the Ruby standard library
 (`Net::HTTP`). Pairs naturally with [bakong-khqr](https://rubygems.org/gems/bakong-khqr)
 for generating the KHQR payloads you then verify.
@@ -241,10 +248,13 @@ shell and an authenticated `gh` CLI.
 Issues and pull requests are welcome at
 <https://github.com/VandyTheCoder/bakong-open-api-ruby>.
 
-## Credits
+## Credits & disclaimer
 
-- Upstream specification: [Bakong Open API documentation](https://api-bakong.nbc.gov.kh/document)
-  published by the National Bank of Cambodia.
+This is an **independent, unofficial Ruby client** built against the public
+[Bakong Open API documentation](https://api-bakong.nbc.gov.kh/document)
+published by the National Bank of Cambodia. The NBC has not reviewed,
+endorsed, or sponsored this project. All trademarks and API specifications
+remain the property of the National Bank of Cambodia.
 
 ## License
 

@@ -8,9 +8,14 @@ Gem::Specification.new do |spec|
   spec.authors       = ["Vandy Sodanheang"]
   spec.email         = ["vandysodanheang@gmail.com"]
 
-  spec.summary       = "Ruby client for the Bakong Open API (National Bank of Cambodia)."
+  spec.summary       = "Unofficial Ruby client for the Bakong Open API (National Bank of Cambodia)."
   spec.description   = <<~DESC
-    A Ruby wrapper around the Bakong Open API (https://api-bakong.nbc.gov.kh).
+    An unofficial, community-maintained Ruby client for the Bakong Open API
+    published by the National Bank of Cambodia. This gem is NOT an official
+    SDK from the NBC or any Bakong-affiliated entity — it is implemented
+    independently against the public API documentation available at
+    https://api-bakong.nbc.gov.kh/document.
+
     Authenticate, manage tokens, look up Bakong accounts, verify transactions
     by md5/hash/short-hash/external ref/instruction ref, and generate KHQR
     deep links. Zero runtime gem dependencies — uses only the Ruby standard
