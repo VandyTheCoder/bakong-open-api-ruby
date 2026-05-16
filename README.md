@@ -223,6 +223,15 @@ else
 end
 ```
 
+## About the `bakong-*` namespace
+
+The `bakong-` prefix is used as an **umbrella namespace** for Cambodian
+payment-system gems — the same convention as `aws-sdk-*` and
+`google-cloud-*`. Each `bakong-*` gem is independent and installable on its
+own, but they share the top-level `Bakong::` module so they compose cleanly
+in the same codebase. Today the family is [bakong-khqr](https://rubygems.org/gems/bakong-khqr)
+and `bakong-open-api`; more may follow as the Bakong ecosystem grows.
+
 ## Development
 
 ```sh
